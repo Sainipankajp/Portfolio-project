@@ -1,0 +1,10 @@
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1.2s ease-out;
+}
+
+.scroll-animate.show {
+  opacity: 1;
+  transform: translateY(0px);
+}

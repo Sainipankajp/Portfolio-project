@@ -1,0 +1,38 @@
+/* ScrollAnimation.css */
+
+/* Initial state: hidden and slightly moved */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+/* When in view: show element */
+.scroll-animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Optional: slide from left */
+.scroll-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease-out;
+}
+
+.scroll-left.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Optional: slide from right */
+.scroll-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 0.8s ease-out;
+}
+
+.scroll-right.show {
+  opacity: 1;
+  transform: translateX(0);
+}
